@@ -2,7 +2,7 @@
 
 Physical Intuitions is the house style for technical reports that explain how physical and learning systems work: SLAM, sonar, vehicle dynamics, control and learned policies. A report is a calm, editorial page, set in a serif for headings and a humanist sans for text, with figures that look as if they came from a carefully made paper but that the reader can move, hover and switch. The look borrows the quiet of research-lab blogs, the frosted glass of product pages and the hatching of printed scientific figures, and it is its own identity: never use another organisation's name, logo or layouts.
 
-**This document is the spec an AI (or a person) follows when writing a report.** Read it before making the first page. The tokens are the exact values; the modules (Components) show each building block running the real library; the kit (`kit/`) is that library.
+**This document is the spec an AI (or a person) follows when writing a report.** Read it before making the first page. The tokens are the exact values; the modules (Components) show each building block running the real library; the kit (`kit/`) is that library's theme.
 
 ---
 
@@ -106,7 +106,7 @@ Older single-figure modules (BlockDiagram, FlowDiagram, StepResponse, Autoencode
 
 ## 9. Making a report
 
-The kit in `kit/` is the library (also at github.com/lynet55/bb_theme):
+`kit/` holds the theme (`report.css`, `charts.js`, `template.html`); the builder and exporter (`build.py`, `export.py`) are in the repository, github.com/lynet55/bb_theme:
 
 1. Write `posts/<name>/post.md`: front matter (`title`, `date`, `summary`, `findings`), Markdown text, and one fenced `figure` block per figure. CSV data goes in `data/`.
 2. `python build.py posts/<name>` writes one self-contained HTML page.

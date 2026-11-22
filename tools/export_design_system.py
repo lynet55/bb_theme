@@ -7,7 +7,7 @@ Writes <out>/project/... in the layout of a Design System artifact:
   README.md, tokens.json, Control.md, ML.md       copied from design-system/
   components/<Module>/README.md + preview.html    one per basic module; previews run the real library
   components/Cover/preview.html                   copied from design-system/cover.html
-  kit/                                            report.css, charts.js, template.html, build.py, export.py
+  kit/                                            report.css, charts.js, template.html
 
 Previews are built from posts/_design-system (the gallery post): each figure there becomes the preview
 of one module, with its data inlined, so a preview is exactly what a report renders.
@@ -107,7 +107,7 @@ def main():
             shutil.copy(DS / f, out / f)
     kit = out / "kit"
     kit.mkdir(parents=True, exist_ok=True)
-    for f in ("theme/report.css", "theme/charts.js", "theme/template.html", "build.py", "export.py"):
+    for f in ("theme/report.css", "theme/charts.js", "theme/template.html"):  # .py cannot be served by the artifact
         shutil.copy(ROOT / f, kit / Path(f).name)
     print("wrote", out)
     for p in sorted(out.rglob("*")):
