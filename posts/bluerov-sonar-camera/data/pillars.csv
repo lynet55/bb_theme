@@ -1,0 +1,7 @@
+model,panel,value,ylabel
+Sonar only,Goals per episode,3.74,Goals / episode (of 5)
+Sonar only,All 5 goals,55,Episodes (%)
+Sonar only,Collision,37,Episodes (%)
+"Sonar + camera (gated attn, d8)",Goals per episode,3.8,Goals / episode (of 5)
+"Sonar + camera (gated attn, d8)",All 5 goals,55,Episodes (%)
+"Sonar + camera (gated attn, d8)",Collision,41,Episodes (%)

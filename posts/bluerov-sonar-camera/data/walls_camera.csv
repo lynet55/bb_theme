@@ -1,0 +1,10 @@
+model,panel,value,ylabel
+Sonar only,"Success, walls",4,Success (%)
+Sonar only,"Success, walls without depth change",30,Success (%)
+Sonar only,"Collision, walls",35,Episodes (%)
+Sonar + camera,"Success, walls",42,Success (%)
+Sonar + camera,"Success, walls without depth change",54,Success (%)
+Sonar + camera,"Collision, walls",48,Episodes (%)
+Camera only,"Success, walls",22,Success (%)
+Camera only,"Success, walls without depth change",42,Success (%)
+Camera only,"Collision, walls",55,Episodes (%)

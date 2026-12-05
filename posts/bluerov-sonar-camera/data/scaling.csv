@@ -1,0 +1,7 @@
+model,panel,value,ylabel
+128 envs,Goals per episode,3.51,Goals / episode (of 5)
+128 envs,All 5 goals,49,Episodes (%)
+128 envs,Collision,49,Episodes (%)
+512 envs,Goals per episode,3.9,Goals / episode (of 5)
+512 envs,All 5 goals,59,Episodes (%)
+512 envs,Collision,39,Episodes (%)

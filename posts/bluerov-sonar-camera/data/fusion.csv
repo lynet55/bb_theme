@@ -1,0 +1,7 @@
+method,value
+"Gated attention, d8",55
+"Concat, raw 64",53
+"Gated attention, raw 64",42
+"Concat, d8 (R24, 2000 it)",42
+"Concat, d16",38
+"Modality encoders, d8",19
