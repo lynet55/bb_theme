@@ -287,3 +287,20 @@ mjx-container{color:inherit}
 .pl-text.pl-big{font-size:15px;fill:var(--ink)}
 .pl-halo{stroke:#fff;stroke-width:6;stroke-opacity:.9}
 .mth.halo{filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 2px #fff)}
+/* headline numbers: a row of up to three */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:32px 0}
+.stat{padding:4px 20px 4px 0}
+.stat+.stat{border-left:1px solid var(--rule);padding-left:20px}
+.stat-n{font-size:40px;line-height:44px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.01em;color:var(--ink)}
+.stat.lead .stat-n{color:var(--signal-text)}
+.stat-l{font-size:16px;line-height:22px;color:var(--ink-2);margin:6px 0 4px}
+.stat-s{font-family:var(--mono);font-size:11px;line-height:16px;color:var(--ink-3)}
+/* worked solutions folded under a problem */
+details.sol{margin:-4px 0 22px;padding:2px 0 2px 14px;border-left:2px solid var(--rule)}
+details.sol summary{cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--signal-text);list-style:none}
+details.sol summary::-webkit-details-marker{display:none}
+details.sol summary::before{content:"+ "}
+details.sol[open] summary::before{content:"\2212  "}
+details.sol[open]{border-left-color:var(--signal-text)}
+details.sol>p{margin:8px 0}
+@media print{details.sol>*{display:block}}

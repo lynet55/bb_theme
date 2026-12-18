@@ -36,6 +36,11 @@ MODULES = {
     "stack": ("SignalStack", "Diagrams", 420, "type: stack · blocks, named signals and shapes on every wire"),
     "pinhole": ("Scene3D", "Diagrams", 640, "type: scene · frames, cameras, rays; drag to rotate"),
     "tri": ("InteractiveGeometry", "Interactive", 700, "type: plane · formulas + sliders + live readouts"),
+    "loop": ("BlockDiagram", "Diagrams", 470, "type: stack · control loop, junctions, feedback"),
+    "flow": ("FlowDiagram", "Diagrams", 360, "type: stack · left-to-right pipeline"),
+    "step": ("StepResponse", "Interactive", 620, "type: plane · step response, settling band, live metrics"),
+    "vae": ("Autoencoder", "Diagrams", 520, "type: stack · tensors with shapes, highlighted bottleneck"),
+    "latent": ("LatentSpace", "Interactive", 700, "type: plane · classes by mark, interpolation slider"),
 }
 
 
@@ -83,9 +88,13 @@ def main():
     table = re.search(r"(<table>.*?</table>)", page, re.S).group(1)
     eq = re.search(r'(<p>\s*\\\[.*?\\\]\s*</p>|<div class="math[^"]*">.*?</div>|<p>\$\$.*?\$\$</p>)', page, re.S)
     eq_html = eq.group(1) if eq else r"<p>\[\mathbf{M}\dot{\boldsymbol{\nu}} + \mathbf{C}(\boldsymbol{\nu})\boldsymbol{\nu} = \boldsymbol{\tau}\]</p>"
+    stats = re.search(r'(<div class="stats">.*?\n</div>)', page, re.S).group(1)
+    sol = re.search(r'(<p><strong>Problem\.</strong>.*?</details>)', page, re.S).group(1)
     for name, group, height, sub, body in [
         ("DataTable", "Text", 260, "Markdown pipe table → report table", f"<article>{table}</article>"),
         ("Equation", "Text", 160, "Display maths, LaTeX via MathJax", f"<article>{eq_html}</article>"),
+        ("StatCallout", "Text", 200, "Up to three headline numbers", f"<article>{stats}</article>"),
+        ("Solution", "Text", 200, "Worked answer folded under its problem", f"<article>{sol}</article>"),
     ]:
         d = comp / name
         d.mkdir(parents=True, exist_ok=True)

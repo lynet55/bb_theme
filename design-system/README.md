@@ -101,8 +101,15 @@ Maths is LaTeX, rendered by MathJax: inline `$…$`, display `$$…$$`. Notation
 | InteractiveGeometry | `plane` | 2-D geometry from formulas, sliders, readouts, solver paths, ray casting |
 | DataTable | Markdown table | Comparisons and cheat sheets |
 | Equation | `$$…$$` | Display maths |
+| BlockDiagram | `stack` | Control loops: transfer functions, junctions, feedback |
+| FlowDiagram | `stack` | Left-to-right pipelines with rates and signal sizes |
+| StepResponse | `plane` | Step responses with a settling band and live metrics |
+| Autoencoder | `stack` | Encoder–decoder networks with tensor shapes |
+| LatentSpace | `plane` | Latent codes by class, with interpolation |
+| StatCallout | HTML `div.stats` | Up to three headline numbers |
+| Solution | HTML `details.sol` | Worked answers folded under a problem |
 
-Older single-figure modules (BlockDiagram, FlowDiagram, StepResponse, Autoencoder, LatentSpace, StatCallout) follow **Control.md** and **ML.md**.
+Every module runs the kit; diagrams follow **Control.md** and **ML.md** for notation.
 
 ## 9. Making a report
 
